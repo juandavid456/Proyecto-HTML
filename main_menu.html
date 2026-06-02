@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My PC Store - Catálogo</title>
+    <!-- Hoja de estilos específica para el menú principal / catálogo -->
+    <link rel="stylesheet" href="main_menu.css">
+</head>
+
+<body>
+
+    <!-- Encabezado principal con el logo y barra de búsqueda -->
+    <header class="main-header">
+        <h1 class="logo">My PC Store</h1>
+        <div class="search-container">
+            <input type="text" placeholder="Buscar...">
+        </div>
+    </header>
+
+    <!-- Barra de navegación con enlaces a categorías y secciones -->
+    <nav class="nav-bar">
+        <a href="#">PC gamer</a>
+        <a href="#">Laptops</a>
+        <a href="#">Monitores</a>
+        <a href="#">Mantenimiento</a>
+        <a href="carrito.html">Metodos de pago</a>
+        <a href="login.html">Sobre nosotros</a>
+    </nav>
+
+    <!-- Banner promocional / Hero section en la parte superior -->
+    <section class="hero-banner">
+        <div class="banner-text">
+            Precios<br>increibles
+        </div>
+    </section>
+
+    <!-- Contenedor principal de la cuadrícula de productos -->
+    <main class="products-container">
+
+        <!-- Fila de Producto 1 -->
+        <article class="product-card">
+            <div class="product-image-box">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912925-MLU74599694729_022024-F.webp"
+                    alt="Ventilador XPG">
+            </div>
+            <h2 class="product-title">VENTILADOR XPG HURRICANE 140MM ARGB BLANCO</h2>
+            <div class="product-price">$ 69.000.</div>
+            <button type="button" class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <!-- Fila de Producto 2 -->
+        <article class="product-card">
+            <div class="product-image-box">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912925-MLU74599694729_022024-F.webp"
+                    alt="Ventilador XPG">
+            </div>
+            <h2 class="product-title">VENTILADOR XPG HURRICANE 140MM ARGB BLANCO</h2>
+            <div class="product-price">$ 69.000.</div>
+            <button type="button" class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <!-- Fila de Producto 3 -->
+        <article class="product-card">
+            <div class="product-image-box">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912925-MLU74599694729_022024-F.webp"
+                    alt="Ventilador XPG">
+            </div>
+            <h2 class="product-title">VENTILADOR XPG HURRICANE 140MM ARGB BLANCO</h2>
+            <div class="product-price">$ 69.000.</div>
+            <button type="button" class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <!-- Fila de Producto 4 -->
+        <article class="product-card">
+            <div class="product-image-box">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912925-MLU74599694729_022024-F.webp"
+                    alt="Ventilador XPG">
+            </div>
+            <h2 class="product-title">VENTILADOR XPG HURRICANE 140MM ARGB BLANCO</h2>
+            <div class="product-price">$ 69.000.</div>
+            <button type="button" class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <!-- Fila de Producto 5 -->
+        <article class="product-card">
+            <div class="product-image-box">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912925-MLU74599694729_022024-F.webp"
+                    alt="Ventilador XPG">
+            </div>
+            <h2 class="product-title">VENTILADOR XPG HURRICANE 140MM ARGB BLANCO</h2>
+            <div class="product-price">$ 69.000.</div>
+            <button type="button" class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <!-- Fila de Producto 6 -->
+        <article class="product-card">
+            <div class="product-image-box">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912925-MLU74599694729_022024-F.webp"
+                    alt="Ventilador XPG">
+            </div>
+            <h2 class="product-title">VENTILADOR XPG HURRICANE 140MM ARGB BLANCO</h2>
+            <div class="product-price">$ 69.000.</div>
+            <button type="button" class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+    </main>
+
+    <!-- Botón flotante para acceder rápidamente al carrito de compras -->
+    <a href="carrito.html" class="floating-cart-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" alt="carrito de compras">
+    </a>
+
+    <!-- Mensaje Toast de notificación (oculto por defecto) -->
+    <div id="notification-toast" class="toast">¡Producto agregado al carrito!</div>
+
+    <!-- Script interactivo para controlar la notificación al agregar productos -->
+    <script>
+        const botones = document.querySelectorAll('.btn-add-cart');
+        const toast = document.getElementById('notification-toast');
+
+        botones.forEach(boton => {
+            boton.addEventListener('click', () => {
+                // 1. Le ponemos la clase 'show' para que el CSS lo vuelva visible
+                toast.classList.add('show');
+
+                // 2. Esperamos 2 segundos y se la quitamos para que se oculte solo
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+
+</html>

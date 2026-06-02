@@ -1,0 +1,269 @@
+/* Reset básico para el menú principal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Black', Arial, sans-serif;
+}
+
+/* Fondo global y espacio en la parte inferior para evitar que el botón flotante tape contenido */
+body {
+    background-color: #e3e3e3;
+    padding-bottom: 60px;
+}
+
+/* Encabezado Principal: Gradiente de tres colores en flexbox horizontal */
+.main-header {
+    background: linear-gradient(to right, #3b52ce, #ba51df, #f44fa6);
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Estilo del logotipo */
+.logo {
+    font-size: 38px;
+    font-weight: 900;
+    color: #1b0a0a;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* Contenedor del buscador: Ocupa el 45% del ancho del header */
+.search-container {
+    width: 45%;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    background-color: rgba(255, 255, 255, 0.3);
+    font-size: 16px;
+    outline: none;
+}
+
+/* Barra de navegación secundaria: Gradiente y distribución equitativa de enlaces */
+.nav-bar {
+    background: linear-gradient(to right, #385df4, #9f4bf6, #f4479e);
+    display: flex;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav-bar a {
+    flex: 1; /* Distribuye el espacio sobrante por igual entre todos los enlaces */
+    text-align: center;
+    padding: 10px 5px;
+    color: #120324;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav-bar a:last-child {
+    border-right: none;
+}
+
+/* Efecto hover con fondo blanco traslúcido */
+.nav-bar a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Sección destacada / Banner promocional */
+.hero-banner {
+    width: 100%;
+    height: 380px;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
+        url('https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end; /* Coloca el texto en la parte inferior del banner */
+    padding: 40px;
+}
+
+/* Texto grande del banner con sombra para mejor legibilidad */
+.banner-text {
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Contenedor Grid para la cuadrícula de 3 columnas de productos */
+.products-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas de igual ancho */
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* Tarjeta individual de producto */
+.product-card {
+    background-color: #f6f6f6;
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column; /* Apila imagen, título, precio y botón */
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Contenedor blanco para centrar y resaltar la imagen del producto */
+.product-image-box {
+    background-color: #ffffff;
+    width: 100%;
+    height: 190px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.product-image-box img {
+    max-width: 140px;
+    height: auto;
+}
+
+/* Título del producto con altura fija para alinear los precios entre tarjetas */
+.product-title {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #444444;
+    text-align: center;
+    margin-bottom: 15px;
+    height: 32px;
+    overflow: hidden;
+    line-height: 1.4;
+}
+
+/* Precio alineado a la derecha en negrita */
+.product-price {
+    width: 100%;
+    text-align: right;
+    font-size: 15px;
+    font-weight: bold;
+    color: #222222;
+    margin-bottom: 12px;
+    padding-right: 5px;
+}
+
+/* Botón oscuro para agregar al carrito */
+.btn-add-cart {
+    width: 100%;
+    background-color: #383e46;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn-add-cart:hover {
+    background-color: #24292e;
+}
+
+/* Botón flotante redondo para el acceso rápido al carrito */
+.floating-cart-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    background-color: #ffffff;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-decoration: none;
+}
+
+.floating-cart-btn svg,
+.floating-cart-btn img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* Efecto hover suave con escala en el botón flotante */
+.floating-cart-btn:hover {
+    transform: scale(1.05);
+    background-color: #fcfcfc;
+}
+
+/* Toast de notificación centrado en la parte inferior de la pantalla */
+.toast {
+    position: fixed;
+    background-color: #383e46;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    
+    /* Inicia oculto y cambia la opacidad al agregar la clase 'show' */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Clase para mostrar el Toast dinámicamente mediante JS */
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Estilos adaptables para pantallas medianas/móviles (máximo 768px) */
+@media (max-width: 768px) {
+
+    /* Cambia la cabecera a formato columna */
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .search-container {
+        width: 100%;
+    }
+
+    /* Permite scroll horizontal en la barra de navegación móvil */
+    .nav-bar {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .nav-bar a {
+        flex: none;
+        padding: 12px 20px;
+    }
+
+    /* La cuadrícula de productos pasa a ser de 1 sola columna */
+    .products-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .banner-text {
+        font-size: 36px;
+    }
+}

@@ -1,0 +1,162 @@
+/* Reset básico para eliminar márgenes por defecto y usar border-box */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Cuerpo de la página: Fondo con imagen y gradiente semi-transparente */
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url('https://i.redd.it/0pue0qeqn8j21.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end; /* Alinea la tarjeta de login a la derecha */
+    align-items: center; /* Centra verticalmente la tarjeta */
+    padding-right: 5%; /* Separación del borde derecho en pantallas grandes */
+    position: relative;
+}
+
+/* Marca de agua / Logo en la esquina superior derecha */
+.brand-watermark {
+    position: absolute;
+    top: 40px;
+    right: 5%;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 1px;
+}
+
+/* Tarjeta contenedora del formulario de login */
+.login-card {
+    background-color: #201e50; /* Fondo azul oscuro característico */
+    width: 440px;
+    border-radius: 28px;
+    padding: 45px 35px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5); /* Sombra pronunciada para dar profundidad */
+}
+
+/* Título principal de la tarjeta */
+.login-card h2 {
+    color: white;
+    text-transform: uppercase;
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Espaciado para cada grupo de entrada del formulario */
+.form-group {
+    margin-bottom: 30px;
+}
+
+/* Etiquetas de los campos de texto */
+.form-group label {
+    display: block;
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* Inputs de texto y contraseña redondeados */
+.form-group input {
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 35px;
+    border: none;
+    background-color: #f1f5f9;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Contenedor inferior: Organiza el texto de registro y el botón en fila */
+.footer-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+/* Texto que invita a registrarse */
+.register-text {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.register-text a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Botón de envío principal */
+.btn-submit {
+    background-color: white;
+    color: #201e50;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Efecto hover para el botón de inicio de sesión */
+.btn-submit:hover {
+    background-color: #e2e8f0;
+}
+
+/* Reglas responsivas para pantallas medianas y pequeñas */
+@media (max-width: 768px) {
+    body {
+        justify-content: center; /* Centra la tarjeta horizontalmente */
+        padding-right: 0;
+        padding: 20px;
+    }
+
+    /* Reposiciona la marca de agua arriba al centro */
+    .brand-watermark {
+        top: 20px;
+        right: 50%;
+        transform: translateX(50%);
+        font-size: 18px;
+    }
+
+    /* Ajustes de tamaño y espaciado para la tarjeta */
+    .login-card {
+        width: 100%;
+        max-width: 380px;
+        padding: 30px 20px;
+        margin-top: 40px;
+    }
+
+    .login-card h2 {
+        font-size: 26px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    /* Cambia la distribución del pie del formulario a formato vertical */
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-top: 35px;
+        text-align: center;
+    }
+
+    .btn-submit {
+        width: 100%; /* Botón de ancho completo en móviles */
+    }
+}

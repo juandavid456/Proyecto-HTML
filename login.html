@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My PC Store - Iniciar Sesión</title>
+    <!-- Hoja de estilos específica para la pantalla de inicio de sesión -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <!-- Marca de agua flotante en la parte superior derecha -->
+    <div class="brand-watermark">
+        MY PC
+    </div>
+
+    <!-- Tarjeta central de inicio de sesión -->
+    <main class="login-card">
+        <h2>Inicia Sesion</h2>
+
+        <!-- Formulario que redirige al index/menú al hacer submit -->
+        <form action="index.html">
+            <!-- Grupo de entrada para el correo electrónico -->
+            <div class="form-group">
+                <label for="email">Correo electronico:</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <!-- Grupo de entrada para la contraseña -->
+            <div class="form-group">
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <!-- Pie del formulario: Enlace de registro y botón de envío -->
+            <div class="footer-container">
+                <div class="register-text">
+                    No tienes una cuenta ?<br>
+                    <a href="#">crea una</a>
+                </div>
+                <button type="submit" class="btn-submit">Iniciar Sesion</button>
+            </div>
+        </form>
+    </main>
+
+</body>
+
+</html>
